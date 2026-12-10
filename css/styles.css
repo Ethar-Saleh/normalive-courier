@@ -1,5 +1,6 @@
 :root {
-  --navy: #132f4c;
+  /* Match the dark field baked into the supplied NormaLive logo. */
+  --navy: #111b32;
   --ink: #243b53;
   --muted: #627d98;
   --line: #d9e2ec;
@@ -604,7 +605,7 @@ button { font: inherit; }
 }
 
 /* NormaLive identity */
-.hero-mark { width: 178px; height: 42px; margin-bottom: 7px; background: url('../assets/normalive-logo.png') center / contain no-repeat; }
+.hero-mark { width: 178px; height: 42px; margin-bottom: 7px; background-color: var(--navy); background-image: url('../assets/normalive-logo.png'); background-position: center; background-size: 100% auto; background-repeat: no-repeat; }
 .hero-mark svg { display: none; }
-.detail-mark { width: 126px; height: 42px; background: url('../assets/normalive-logo.png') center / contain no-repeat; border: 0; border-radius: 0; }
+.detail-mark { width: 126px; height: 42px; background-color: var(--navy); background-image: url('../assets/normalive-logo.png'); background-position: center; background-size: 100% auto; background-repeat: no-repeat; border: 0; border-radius: 0; }
 .detail-mark svg { display: none; }
